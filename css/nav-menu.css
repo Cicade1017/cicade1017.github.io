@@ -1,0 +1,84 @@
+/* 导航栏「文章」下拉菜单：参考图一的横向白色圆角卡片 */
+#nav .menus_items > .menus_item > .menus_item_child {
+  left: 50%;
+  right: auto;
+  translate: -50% 0;
+  display: none;
+  width: max-content;
+  margin: 8px 0 0;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: var(--card-bg);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+
+#nav .menus_items > .menus_item:hover > .menus_item_child {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+}
+
+#nav .menus_items > .menus_item > .menus_item_child > li {
+  float: none;
+  margin: 0;
+  padding: 0;
+  border-radius: 8px !important;
+  background: transparent;
+  white-space: nowrap;
+}
+
+#nav .menus_items > .menus_item > .menus_item_child > li:hover {
+  background: var(--text-bg-hover);
+}
+
+#nav .menus_items > .menus_item > .menus_item_child > li > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: auto;
+  padding: 9px 15px;
+  border-radius: 8px;
+  color: var(--font-color) !important;
+  font-size: 15px;
+  line-height: 1.35;
+  white-space: nowrap;
+  text-shadow: none !important;
+}
+
+#nav .menus_items > .menus_item > .menus_item_child > li:hover > a {
+  color: #fff !important;
+}
+
+#nav .menus_items > .menus_item > .menus_item_child > li > a > i {
+  font-size: 15px;
+}
+
+/* 「随便逛逛」：悬停时小图标轻轻摇摆，点击加载时旋转反馈 */
+.menus_items a[href^="javascript:randomPost"] > i {
+  display: inline-block;
+}
+
+.menus_items > .menus_item:hover > a[href^="javascript:randomPost"] > i {
+  animation: random-post-tada .65s ease;
+}
+
+.menus_items a[href^="javascript:randomPost"].is-catching > i {
+  animation: random-post-spin .8s linear infinite;
+}
+
+@keyframes random-post-tada {
+  0%, 100% { transform: rotate(0deg) scale(1); }
+  20%, 60% { transform: rotate(-12deg) scale(1.08); }
+  40%, 80% { transform: rotate(12deg) scale(1.08); }
+}
+
+@keyframes random-post-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menus_items a[href^="javascript:randomPost"] > i {
+    animation: none !important;
+  }
+}

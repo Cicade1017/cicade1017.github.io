@@ -1,0 +1,177 @@
+/*!
+ * pagination-page.css —— 列表页底部分页（fomalhaut「旧时光」同款）
+ * ---------------------------------------------------------------------------
+ * 结构：
+ *   [‹ 上一页] [1] [2] [3] [下一页 ›]
+ *   全部文章 · 第 1 / 3 页 · 共 26 篇文章
+ * 作用范围：仅 nav#pagination 下的列表分页（.pagination），不影响文章底部上一篇/下一篇。
+ * 配色跟随站点主题色 --default-bg-color，并适配深色模式。
+ * 卸载：删掉 _config.butterfly.yml inject.head 的 pagination-page.css 引入即可。
+ */
+
+nav#pagination:not(.pagination-post) {
+  --pg-accent: var(--default-bg-color, #39c5bb);
+  --pg-card: var(--card-bg, #fff);
+  --pg-ink: var(--font-color, #1f2d3d);
+  --pg-hair: rgba(31, 45, 61, 0.12);
+  --pg-hair: color-mix(in srgb, var(--pg-ink) 12%, transparent);
+  --pg-hair-hover: rgba(57, 197, 187, 0.45);
+  --pg-hair-hover: color-mix(in srgb, var(--pg-accent) 45%, transparent);
+  --pg-mute: rgba(31, 45, 61, 0.52);
+  --pg-mute: color-mix(in srgb, var(--pg-ink) 52%, transparent);
+  margin: 30px 0 6px;
+  padding: 20px 0 2px;
+  border-top: 1px solid var(--pg-hair);
+}
+
+[data-theme='dark'] nav#pagination:not(.pagination-post) {
+  --pg-card: var(--card-bg, #1e1e1e);
+}
+
+/* 页码行 */
+nav#pagination:not(.pagination-post) .pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 0;
+  text-align: center;
+}
+
+nav#pagination:not(.pagination-post) .pagination > * {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  width: auto;
+  height: 36px;
+  margin: 0;
+  padding: 0 10px;
+  border: 1px solid var(--pg-hair);
+  border-radius: 10px;
+  background: var(--pg-card);
+  color: var(--pg-ink);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 400;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+  box-shadow: none;
+  transition: color 0.2s, background 0.2s, border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+/* 上一页 / 下一页文字胶囊 */
+nav#pagination:not(.pagination-post) .pagination > .extend.pg-nav {
+  padding: 0 14px;
+  font-size: 0.84rem;
+  white-space: nowrap;
+}
+
+/* 悬停（当前页与禁用项除外） */
+nav#pagination:not(.pagination-post) .pagination > a:hover:not(.current):not(.pg-disabled) {
+  color: var(--pg-accent);
+  border-color: var(--pg-hair-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px -8px color-mix(in srgb, var(--pg-accent) 70%, transparent);
+}
+
+/* 当前页：主题色实心 */
+nav#pagination:not(.pagination-post) .pagination > .page-number.current {
+  color: #fff;
+  background: var(--pg-accent);
+  border-color: var(--pg-accent);
+  cursor: default;
+  transform: none;
+  box-shadow: 0 6px 16px -8px color-mix(in srgb, var(--pg-accent) 85%, transparent);
+}
+
+/* 首尾页缺失的上一页 / 下一页占位 */
+nav#pagination:not(.pagination-post) .pagination > .extend.pg-disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  pointer-events: none;
+  color: var(--pg-ink);
+  background: var(--pg-card);
+  border-color: var(--pg-hair);
+  box-shadow: none;
+}
+
+/* 省略号 */
+nav#pagination:not(.pagination-post) .pagination > .space {
+  min-width: 22px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--pg-mute);
+  font-size: 0.88rem;
+  font-weight: 400;
+  user-select: none;
+}
+
+/* 页码下方的范围说明 */
+nav#pagination:not(.pagination-post) .pg-meta {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--pg-mute);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 窄屏 */
+@media screen and (max-width: 768px) {
+  nav#pagination:not(.pagination-post) {
+    margin-top: 24px;
+    padding-top: 16px;
+  }
+
+  nav#pagination:not(.pagination-post) .pagination {
+    gap: 6px;
+  }
+
+  nav#pagination:not(.pagination-post) .pagination > * {
+    min-width: 34px;
+    height: 34px;
+    padding: 0 8px;
+    border-radius: 9px;
+    font-size: 0.84rem;
+  }
+
+  nav#pagination:not(.pagination-post) .pagination > .extend.pg-nav {
+    padding: 0 11px;
+    font-size: 0.8rem;
+  }
+
+  nav#pagination:not(.pagination-post) .pagination > .space {
+    min-width: 18px;
+    height: 34px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  nav#pagination:not(.pagination-post) .pagination {
+    gap: 4px;
+  }
+
+  nav#pagination:not(.pagination-post) .pagination > * {
+    min-width: 30px;
+    height: 32px;
+    padding: 0 6px;
+    font-size: 0.8rem;
+  }
+
+  nav#pagination:not(.pagination-post) .pagination > .extend.pg-nav {
+    padding: 0 8px;
+    font-size: 0.76rem;
+  }
+
+  nav#pagination:not(.pagination-post) .pagination > .space {
+    min-width: 14px;
+    height: 32px;
+  }
+}

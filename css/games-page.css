@@ -1,0 +1,745 @@
+/*!
+ * games-page.css —— 「游戏」游戏库页（/games/）专属样式
+ * ---------------------------------------------------------------------------
+ * 只作用于 #game-app，其它页面零影响。
+ * 卸载：删掉 _config.butterfly.yml inject.head 的 games-page.css 引入行即可。
+ */
+
+#game-app {
+  --gp-accent: var(--default-bg-color, #39c5bb);
+  --gp-card: var(--card-bg, #fff);
+  --gp-text: var(--font-color, #1f1f1f);
+  --gp-muted: rgba(31, 31, 31, 0.58);
+  --gp-muted: color-mix(in srgb, var(--gp-text) 58%, transparent);
+  --gp-soft: rgba(57, 197, 187, 0.08);
+  --gp-soft: color-mix(in srgb, var(--gp-accent) 9%, transparent);
+  --gp-soft-2: rgba(57, 197, 187, 0.16);
+  --gp-soft-2: color-mix(in srgb, var(--gp-accent) 16%, transparent);
+  --gp-line: rgba(57, 197, 187, 0.22);
+  --gp-line: color-mix(in srgb, var(--gp-accent) 22%, transparent);
+  --gp-line-strong: rgba(57, 197, 187, 0.44);
+  --gp-line-strong: color-mix(in srgb, var(--gp-accent) 44%, transparent);
+  --gp-border: rgba(7, 17, 27, 0.08);
+  --gp-border: color-mix(in srgb, var(--gp-text) 8%, transparent);
+  --gp-surface: rgba(7, 17, 27, 0.035);
+  --gp-surface: color-mix(in srgb, var(--gp-text) 4%, var(--gp-card));
+  --gp-card-bg: rgba(255, 255, 255, 0.72);
+  --gp-card-bg: color-mix(in srgb, var(--gp-card) 86%, var(--gp-text) 3%);
+  --gp-cover-bg: rgba(7, 17, 27, 0.06);
+  --gp-cover-bg: color-mix(in srgb, var(--gp-text) 6%, var(--gp-card));
+  --gp-shadow: 0 10px 24px -16px rgba(7, 17, 27, 0.28), 0 2px 6px rgba(7, 17, 27, 0.04);
+  --gp-shadow-hover: 0 18px 36px -18px rgba(7, 17, 27, 0.36), 0 4px 10px rgba(7, 17, 27, 0.06);
+
+  width: 100%;
+  color: var(--gp-text);
+}
+
+[data-theme='dark'] #game-app {
+  --gp-muted: color-mix(in srgb, var(--gp-text) 66%, transparent);
+  --gp-soft: color-mix(in srgb, var(--gp-accent) 12%, transparent);
+  --gp-soft-2: color-mix(in srgb, var(--gp-accent) 20%, transparent);
+  --gp-line: color-mix(in srgb, var(--gp-accent) 28%, transparent);
+  --gp-line-strong: color-mix(in srgb, var(--gp-accent) 50%, transparent);
+  --gp-border: rgba(255, 255, 255, 0.09);
+  --gp-surface: color-mix(in srgb, var(--gp-text) 6%, var(--gp-card));
+  --gp-card-bg: color-mix(in srgb, #ffffff 4%, var(--gp-card));
+  --gp-cover-bg: color-mix(in srgb, #ffffff 7%, var(--gp-card));
+  --gp-shadow: 0 10px 24px -16px rgba(0, 0, 0, 0.75), 0 2px 6px rgba(0, 0, 0, 0.25);
+  --gp-shadow-hover: 0 18px 38px -18px rgba(0, 0, 0, 0.9), 0 4px 10px rgba(0, 0, 0, 0.32);
+}
+
+#game-app [hidden] {
+  display: none !important;
+}
+
+#game-app .gp-inner {
+  width: 100%;
+  animation: gp-fade-up 0.4s ease both;
+}
+
+.game-noscript {
+  margin: 0;
+  padding: 30px 10px;
+  text-align: center;
+  color: var(--font-color, #666);
+}
+
+/* ---------------------------------------------------------------- 顶部 */
+
+#game-app .gp-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 18px;
+  margin: 0 0 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--gp-border);
+}
+
+#game-app .gp-heading {
+  min-width: 0;
+}
+
+#game-app .gp-kicker {
+  margin: 0 0 4px;
+  color: var(--gp-muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+#game-app .gp-kicker::before {
+  content: '';
+  display: inline-block;
+  width: 16px;
+  height: 2px;
+  margin-right: 7px;
+  vertical-align: middle;
+  border-radius: 999px;
+  background: var(--gp-accent);
+}
+
+#game-app .gp-title {
+  margin: 0;
+  color: var(--gp-text);
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  line-height: 1.3;
+}
+
+#game-app .gp-summary {
+  margin: 7px 0 0;
+  color: var(--gp-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#game-app .gp-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#game-app .gp-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 13px;
+  border: 1px solid var(--gp-border);
+  border-radius: 999px;
+  background: var(--gp-card-bg);
+  color: var(--gp-muted);
+  box-shadow: 0 4px 12px -10px rgba(7, 17, 27, 0.3);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+#game-app .gp-tab:hover {
+  color: var(--gp-text);
+  border-color: var(--gp-line-strong);
+  background: var(--gp-soft);
+}
+
+#game-app .gp-tab.active {
+  color: var(--gp-text);
+  border-color: var(--gp-line-strong);
+  background: var(--gp-soft-2);
+  box-shadow: inset 0 0 0 1px var(--gp-line), 0 6px 14px -10px var(--gp-line-strong);
+}
+
+#game-app .gp-tab i {
+  font-size: 14px;
+  color: var(--gp-muted);
+  transition: color 0.2s ease;
+}
+
+#game-app .gp-tab.active i {
+  color: var(--gp-text);
+}
+
+#game-app .gp-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 19px;
+  height: 16px;
+  padding: 0 3px;
+  border-radius: 4px;
+  background: var(--gp-surface);
+  color: var(--gp-muted);
+  font-size: 8.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+#game-app .gp-tab-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--gp-surface);
+  color: var(--gp-muted);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+#game-app .gp-tab.active .gp-tab-count {
+  background: var(--gp-accent);
+  color: #fff;
+}
+
+/* ---------------------------------------------------------------- 列表 */
+
+#game-app .gp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#game-app .gp-card {
+  display: grid;
+  grid-template-columns: 232px minmax(0, 1fr);
+  gap: 18px;
+  padding: 14px;
+  border: 1px solid var(--gp-border);
+  border-radius: 16px;
+  background: var(--gp-card-bg);
+  box-shadow: var(--gp-shadow);
+  animation: gp-fade-up 0.38s ease both;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+#game-app .gp-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--gp-line-strong);
+  box-shadow: var(--gp-shadow-hover);
+}
+
+#game-app .gp-cover {
+  position: relative;
+  display: block;
+  align-self: start;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 11px;
+  background: var(--gp-cover-bg);
+  color: var(--gp-muted);
+  text-decoration: none;
+}
+
+#game-app .gp-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+#game-app .gp-card:hover .gp-cover img {
+  transform: scale(1.035);
+}
+
+#game-app .gp-cover-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: 100%;
+  height: 100%;
+  min-height: 110px;
+  padding: 12px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, var(--gp-soft), var(--gp-surface));
+  text-align: center;
+}
+
+#game-app .gp-cover-placeholder i {
+  font-size: 22px;
+  color: var(--gp-muted);
+}
+
+#game-app .gp-cover-placeholder .gp-mark {
+  height: 24px;
+  padding: 0 8px;
+  font-size: 11px;
+}
+
+#game-app .gp-cover-placeholder-name {
+  max-width: 100%;
+  color: var(--gp-muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#game-app .gp-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 2px 2px 2px 0;
+}
+
+#game-app .gp-mainline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+#game-app .gp-name {
+  margin: 0;
+  min-width: 0;
+  color: var(--gp-text);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+#game-app .gp-name a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+#game-app .gp-name a:hover {
+  color: var(--gp-accent);
+}
+
+#game-app .gp-platform-pill {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 1px;
+  padding: 4px 9px;
+  border: 1px solid var(--gp-border);
+  border-radius: 999px;
+  background: var(--gp-surface);
+  color: var(--gp-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+#game-app .gp-platform-pill i {
+  font-size: 12px;
+}
+
+#game-app .gp-platform-pill .gp-mark {
+  height: 15px;
+  min-width: 18px;
+  padding: 0 3px;
+  font-size: 8px;
+}
+
+#game-app .gp-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 10px;
+}
+
+#game-app .gp-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 7px;
+  background: var(--gp-surface);
+  color: var(--gp-muted);
+  font-size: 12.5px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+#game-app .gp-stat i {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+#game-app .gp-stat b {
+  color: var(--gp-text);
+  font-weight: 700;
+}
+
+#game-app .gp-stat-recent b {
+  color: var(--gp-text);
+}
+
+#game-app .gp-stat-recent i {
+  color: #e6a23c;
+  opacity: 1;
+}
+
+#game-app .gp-progress {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  height: 6px;
+  margin-top: 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--gp-surface);
+}
+
+#game-app .gp-progress > span {
+  display: block;
+  height: 100%;
+  min-width: 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--gp-soft-2), var(--gp-accent));
+  transition: width 0.5s ease;
+}
+
+#game-app .gp-progress[data-tone='high'] > span {
+  background: linear-gradient(90deg, rgba(230, 162, 60, 0.35), #e6a23c);
+}
+
+#game-app .gp-progress[data-tone='legend'] > span {
+  background: linear-gradient(90deg, rgba(240, 120, 90, 0.35), #f0785a);
+}
+
+#game-app .gp-note {
+  margin: 11px 0 0;
+  color: var(--gp-muted);
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+#game-app .gp-achievements {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+#game-app .gp-achievement {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  border: 1px solid var(--gp-border);
+  border-radius: 8px;
+  background: var(--gp-surface);
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+#game-app a.gp-achievement:hover {
+  transform: translateY(-2px);
+  border-color: var(--gp-line-strong);
+}
+
+#game-app .gp-achievement img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#game-app .gp-achievement-more {
+  width: auto;
+  min-width: 32px;
+  padding: 0 9px;
+  gap: 5px;
+  color: var(--gp-muted);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#game-app .gp-achievement-more i {
+  color: #e6a23c;
+  font-size: 12px;
+}
+
+#game-app a.gp-achievement-more:hover {
+  color: var(--gp-text);
+}
+
+#game-app .gp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+#game-app .gp-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid var(--gp-border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--gp-muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+#game-app .gp-action i {
+  font-size: 11px;
+}
+
+#game-app .gp-action:hover {
+  color: var(--gp-text);
+  border-color: var(--gp-line-strong);
+  background: var(--gp-soft);
+}
+
+#game-app .gp-action-primary {
+  color: var(--gp-text);
+  border-color: var(--gp-line);
+  background: var(--gp-soft);
+}
+
+/* ---------------------------------------------------------------- 分页 */
+
+#game-app .gp-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 22px 0 2px;
+}
+
+#game-app .gp-page-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid var(--gp-border);
+  border-radius: 10px;
+  background: var(--gp-card-bg);
+  color: var(--gp-muted);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+#game-app .gp-page-btn:hover:not(:disabled):not(.current) {
+  color: var(--gp-text);
+  border-color: var(--gp-line-strong);
+  background: var(--gp-soft);
+  transform: translateY(-1px);
+}
+
+#game-app .gp-page-btn.current {
+  color: var(--gp-text);
+  border-color: var(--gp-line-strong);
+  background: var(--gp-soft-2);
+  cursor: default;
+}
+
+#game-app .gp-page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+#game-app .gp-page-arrow {
+  padding: 0 9px;
+}
+
+#game-app .gp-page-arrow i {
+  font-size: 11px;
+}
+
+#game-app .gp-page-ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 36px;
+  color: var(--gp-muted);
+  font-size: 13px;
+}
+
+/* ---------------------------------------------------------------- 空状态 */
+
+#game-app .gp-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 46px 20px;
+  border: 1px dashed var(--gp-border);
+  border-radius: 16px;
+  background: var(--gp-surface);
+  text-align: center;
+}
+
+#game-app .gp-empty-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 12px;
+  border-radius: 50%;
+  background: var(--gp-soft);
+  color: var(--gp-muted);
+  font-size: 20px;
+}
+
+#game-app .gp-empty-icon .gp-mark {
+  height: 22px;
+  padding: 0 6px;
+  font-size: 10px;
+}
+
+#game-app .gp-empty h2 {
+  margin: 0;
+  color: var(--gp-text);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+#game-app .gp-empty p {
+  margin: 6px 0 0;
+  color: var(--gp-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ---------------------------------------------------------------- 响应式 */
+
+@media (max-width: 768px) {
+  #game-app .gp-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 13px;
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+  }
+
+  #game-app .gp-title {
+    font-size: 22px;
+  }
+
+  #game-app .gp-tabs {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 3px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #game-app .gp-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  #game-app .gp-tab {
+    flex: 0 0 auto;
+  }
+
+  #game-app .gp-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 11px;
+    border-radius: 14px;
+  }
+
+  #game-app .gp-cover {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+
+  #game-app .gp-info {
+    padding: 0 2px 2px;
+  }
+
+  #game-app .gp-name {
+    font-size: 16.5px;
+  }
+
+  #game-app .gp-progress {
+    max-width: none;
+  }
+
+  #game-app .gp-actions {
+    padding-top: 10px;
+  }
+
+  #game-app .gp-empty {
+    padding: 36px 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  #game-app .gp-stats {
+    gap: 6px;
+  }
+
+  #game-app .gp-stat {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+
+  #game-app .gp-platform-pill {
+    padding: 3px 7px;
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #game-app .gp-inner,
+  #game-app .gp-card {
+    animation: none;
+  }
+
+  #game-app .gp-card,
+  #game-app .gp-cover img,
+  #game-app .gp-progress > span {
+    transition: none;
+  }
+}
+
+@keyframes gp-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,341 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>观影 | Cicade's Blog</title><meta name="author" content="Cicade"><meta name="copyright" content="Cicade"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta property="og:type" content="website">
+<meta property="og:title" content="观影">
+<meta property="og:url" content="https://cicade1017.top/movies/index.html">
+<meta property="og:site_name" content="Cicade&#39;s Blog">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://cicade1017.top/images/touxiang.png">
+<meta property="article:published_time" content="2027-01-01T12:00:00.000Z">
+<meta property="article:modified_time" content="2027-01-02T13:20:13.591Z">
+<meta property="article:author" content="Cicade">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://cicade1017.top/images/touxiang.png"><script type="application/ld+json"></script><link rel="shortcut icon" href="/images/touxiang.png"><link rel="canonical" href="https://cicade1017.top/movies/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.5.4"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.9/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', 'undefined')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', 'undefined')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: {"appId":"WHE6ZWNP9E","apiKey":"7608a2e20e3e1e41b211f23a0b4dd866","indexName":"hexo-blog","hitsPerPage":6,"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"找到 ${hits} 条结果，耗时 ${time} 毫秒"}},
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '观影',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'page'
+}</script><link rel="stylesheet" href="/css/custom.css"><canvas id="bubble_canvas" style="position:fixed;top:0;left:0;width:100%;height:100%;z-index:999999;pointer-events:none"></canvas><link rel="stylesheet" href="//at.alicdn.com/t/c/font_5127912_lhp1vpgoybs.css"><style type="text/css">.aplayer.aplayer-fixed.aplayer-narrow .aplayer-body{left:-66px!important}.aplayer.aplayer-fixed.aplayer-narrow .aplayer-body:hover{left:0!important}</style><link rel="stylesheet" href="/css/archive-page.css?v=4"><link rel="stylesheet" href="/css/stats-page.css?v=1"><link rel="stylesheet" href="/css/pagination-page.css?v=3"><link rel="stylesheet" href="/css/nav-menu.css?v=2"><link rel="stylesheet" href="/css/aside-calendar.css?v=5"><link rel="stylesheet" href="/css/home-showcase.css?v=19"><link rel="stylesheet" href="/css/books-page.css?v=9"><link rel="stylesheet" href="/css/movies-page.css?v=3"><link rel="stylesheet" href="/css/games-page.css?v=1"><link rel="stylesheet" href="/css/full-layout.css?v=2"><!-- hexo injector head_end start --><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-wowjs/lib/animate.min.css" media="print" onload="this.media='all'"><!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.1"></head><body><div id="loading-box" onclick="document.getElementById(&quot;loading-box&quot;).classList.add(&quot;loaded&quot;)"><div class="loading-bg"><img class="loading-img nolazyload" src="https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20260408161833393.webp"/><div class="loading-image-dot"></div><div id="loading-percentage">0%</div></div></div><script>const loadingPercentage = document.getElementById("loading-percentage");
+loadingPercentage.style.color = "black";
+let loadingPercentageValue = 0;
+let loadingPercentageTimer = null;
+let loadingFinishTimer = null;
+
+function updateLoadingPercentage(value) {
+  loadingPercentageValue = Math.max(0, Math.min(100, Math.round(value)));
+  loadingPercentage.textContent = loadingPercentageValue + "%";
+}
+
+function startLoadingPercentage() {
+  if (loadingPercentageTimer) clearInterval(loadingPercentageTimer);
+  if (loadingFinishTimer) {
+    clearTimeout(loadingFinishTimer);
+    loadingFinishTimer = null;
+  }
+  updateLoadingPercentage(0);
+  loadingPercentageTimer = setInterval(function () {
+    if (loadingPercentageValue >= 92) return;
+    var step = loadingPercentageValue < 50 ? 6 : (loadingPercentageValue < 80 ? 3 : 1);
+    updateLoadingPercentage(loadingPercentageValue + step);
+  }, 100);
+}
+
+function stopLoadingPercentage() {
+  if (loadingPercentageTimer) {
+    clearInterval(loadingPercentageTimer);
+    loadingPercentageTimer = null;
+  }
+}
+
+const preloader = {
+  endLoading: () => {
+    stopLoadingPercentage();
+    updateLoadingPercentage(100);
+    if (loadingFinishTimer) clearTimeout(loadingFinishTimer);
+    loadingFinishTimer = setTimeout(() => {
+      document.body.style.overflow = 'auto';
+      document.getElementById('loading-box').classList.add("loaded");
+    }, 180);
+  },
+  initLoading: () => {
+    document.body.style.overflow = '';
+    document.getElementById('loading-box').classList.remove("loaded");
+    startLoadingPercentage();
+  }
+}
+
+startLoadingPercentage();
+window.addEventListener('load', () => { preloader.endLoading() });
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() });
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() });
+}</script><div class="bg-animation" id="web_bg" style="background-color: #F0F9EF;"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/images/touxiang.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">30</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">12</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">4</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-newspaper"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/stats/"><i class="fa-fw fas fa-chart-pie"></i><span> 文章统计</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/books/"><i class="fa-fw fas fa-book-open"></i><span> 阅读</span></a></div><div class="menus_item"><a class="site-page" href="/movies/"><i class="fa-fw fas fa-video"></i><span> 观影</span></a></div><div class="menus_item"><a class="site-page" href="/games/"><i class="fa-fw fas fa-gamepad"></i><span> 游戏</span></a></div><div class="menus_item"><a class="site-page" href="javascript:randomPost();"><i class="fa-fw fas fa-shoe-prints"></i><span> 随便逛逛</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li></ul></div></div></div></div><div class="page type-movies full-layout" id="body-wrap"><header class="not-top-img fixed" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">Cicade's Blog</span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-newspaper"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/stats/"><i class="fa-fw fas fa-chart-pie"></i><span> 文章统计</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/books/"><i class="fa-fw fas fa-book-open"></i><span> 阅读</span></a></div><div class="menus_item"><a class="site-page" href="/movies/"><i class="fa-fw fas fa-video"></i><span> 观影</span></a></div><div class="menus_item"><a class="site-page" href="/games/"><i class="fa-fw fas fa-gamepad"></i><span> 游戏</span></a></div><div class="menus_item"><a class="site-page" href="javascript:randomPost();"><i class="fa-fw fas fa-shoe-prints"></i><span> 随便逛逛</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li></ul></div></div></div><div id="nav-right"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i></span></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><h1 class="title-seo">观影</h1><section class="main-hero-waves-area waves-area"><svg class="waves-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M -160 44 c 30 0 58 -18 88 -18 s 58 18 88 18 s 58 -18 88 -18 s 58 18 88 18 v 44 h -352 Z"></path></defs><g class="parallax"><use href="#gentle-wave" x="48" y="0"></use><use href="#gentle-wave" x="48" y="3"></use><use href="#gentle-wave" x="48" y="5"></use><use href="#gentle-wave" x="48" y="7"></use></g></svg></section></header><main class="layout" id="content-inner"><div id="page"><div class="movie-app" id="movie-app"><script id="movie-data" type="application/json">[{"name":"电影","movies":[{"title":"垫底辣妹","original_title":"ビリギャル","director":"土井裕泰","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102020152236.webp","category":["剧情","家庭"],"stars":10,"watch_time":"","year":"2015","region":"日本","summary":"成绩垫底、只有小学四年级水平的高中辣妹工藤沙耶加，在补习班老师坪田的独特引导与鼓励下，立下考取庆应大学的宏愿，展开一场不被看好的绝地逆袭。影片改编自真人真事[reference:1]。","review":"","download":"https://movie.douban.com/subject/26259677/"},{"title":"百元之恋","original_title":"百円の恋","director":"武正晴","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102020152237.webp","category":["剧情","运动"],"stars":7,"watch_time":"","year":"2014","region":"日本","summary":"32岁的“家里蹲”一子与家人矛盾激化后搬出家门，在百元超市谋得收银员工作，却接连遭遇挫败。极度压抑之际，她选择走进拳击馆，渴望通过拳击获得哪怕一次的认可与释放[reference:2]。","review":"","download":"https://movie.douban.com/subject/25761178/"},{"title":"挽救计划","original_title":"Project Hail Mary","director":"菲尔·罗德 / 克里斯托弗·米勒","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102020152238.webp","category":["科幻","惊悚"],"stars":10,"watch_time":"","year":"2026","region":"美国","summary":"中学科学教师格雷斯在深空飞船中醒来，记忆支离破碎。随着记忆恢复，他发现自己被选中执行一项自杀式任务：前往数亿光年外，为被“噬星体”蚕食的太阳寻找解法。在孤立无援的绝境中，他遇到了同样为拯救母星而来的外星工程师洛基，两个语言不通的生命成为彼此唯一的依靠[reference:4]。","review":"","download":"https://movie.douban.com/subject/35010610/"},{"title":"三傻大闹宝莱坞","original_title":"3 Idiots","director":"拉库马·希拉尼","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102020731100.webp","category":["剧情","喜剧","爱情","歌舞"],"stars":8,"watch_time":"","year":"2009","region":"印度","summary":"法兰、拉杜与兰乔是皇家工程学院的学生，三人共居一室，结为好友。在以严格著称的学院里，兰乔是个非常与众不同的学生，他不死记硬背，甚至公然顶撞校长，质疑他的教学方法。他鼓动法兰与拉杜去勇敢追寻理想，还劝说校长的二女儿碧雅离开满眼铜臭的未婚夫。兰乔的特立独行引起了模范学生“消音器”的不满，他约定十年后再与兰乔一决高下，看哪种生活方式更能取得成功。[reference:0]","review":"","download":"https://movie.douban.com/subject/3793023/"},{"title":"摔跤吧！爸爸","original_title":"Dangal","director":"涅提·蒂瓦里","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102020729876.webp","category":["剧情","传记","运动"],"stars":7,"watch_time":"","year":"2016","region":"印度","summary":"马哈维亚·辛格·珀尕曾是印度国家摔跤冠军，因生活所迫放弃摔跤。他希望儿子可以帮他完成梦想，赢得世界级金牌，结果生了四个女儿。本以为梦想破碎的他却意外发现女儿身上的惊人天赋，决定按照摔跤手的标准训练两个女儿，让她们练习摔跤，并赢得一个又一个冠军，最终成为激励千千万万女性的榜样。","review":"","download":"https://movie.douban.com/subject/26387939/"}]},{"name":"动漫","movies":[{"title":"我想吃掉你的胰脏","original_title":"君の膵臓をたべたい","director":"牛岛新一郎","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102170857465.webp","category":["爱情","青春","动画"],"stars":10,"watch_time":"","year":"2018","region":"日本","summary":"不擅交际的高中男生在医院偶然捡到同班女生山内樱良的秘密日记《共病文库》，得知她罹患胰脏疾病、余生无几。个性截然相反的两人因此成为彼此唯一知情者，在樱良的愿望清单与日常相处中逐渐走近。对少年而言，他希望少女恢复健康；对少女而言，她想要正常的人生与他一起活着。","review":"","download":"https://movie.douban.com/subject/27107140/"},{"title":"夏日幽灵","original_title":"サマーゴースト","director":"loundraw","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102180001128.webp","category":["动画","短片","奇幻"],"stars":"10","watch_time":"","year":"2021","region":"日本","summary":"“知道夏日幻魂吗？”通过网络相识的高中生友也、葵、凉，各自怀着无法迈向心仪人生、找不到容身之处、未来被病痛剥夺的沉重烦恼。据传，只要在夏夜燃放烟花，那位年轻女性的幽灵“夏日幻魂”便会现身。三人带着各自必须见到幽灵的理由，在生与死交织的夏夜，试图叩问“死是什么感觉”，也在与幽灵的相遇中重新触碰活着的意义。","review":"","download":"https://movie.douban.com/subject/35368245/"},{"title":"灰与幻想的格林姆迦尔","original_title":"灰と幻想のグリムガル","director":"中村亮介 / 尾崎隆晴 / 工藤进 / 下司泰弘 / 井端义秀","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102181555628.webp","category":["动画","奇幻","冒险"],"stars":10,"watch_time":"","year":"2016","region":"日本","summary":"哈尔希洛回过神来，发现自己身处黑暗之中，完全不知道身在何处、为何在此，也不记得自己从哪里来。身边是一群同样失去记忆、只记得名字的男女。为了生存，他们组成队伍，成为见习义勇兵，踏入这个宛如游戏般的异世界“格林姆迦尔”。没有外挂、没有天赋，资质平庸的他们从零开始学习技能、选择职业，靠讨伐哥布林换取微薄收入来维持生计。这是一部关于一群普通人在异世界里“仅仅为了活下去”而挣扎求存的写实冒险谭[reference:0]。","review":"","download":"https://movie.douban.com/subject/26644116/"},{"title":"声之形","original_title":"聲の形","director":"山田尚子","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102170857462.webp","category":["动画","青春","剧情"],"stars":8,"watch_time":"","year":"2016","region":"日本","summary":"小学时带头欺凌听障少女西宫硝子的石田将也，因霸凌行为被周围人孤立，从此封闭内心。多年后，升入高中的他决定去向硝子道歉。两个曾因伤害而疏远的人重逢，在笨拙的接触中尝试理解彼此，也重新面对自己与周围的世界。","review":"","download":"https://movie.douban.com/subject/26264454/"},{"title":"你的名字","original_title":"君の名は。","director":"新海诚","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102170857463.webp","category":["爱情","动画","奇幻","青春"],"stars":8,"watch_time":"","year":"2016","region":"日本","summary":"住在深山小镇的少女宫水三叶与东京少年立花泷，在睡梦中意外交换了身体。两人以对方的身份过着彼此的一天，在反复的互换中逐渐熟悉并牵挂对方。然而当泷决定去寻找三叶时，才发现两人之间横亘着无法轻易跨越的时间与命运。","review":"","download":"https://movie.douban.com/subject/26683290/"},{"title":"天气之子","original_title":"天気の子","director":"新海诚","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102170857464.webp","category":["爱情","动画","奇幻"],"stars":6,"watch_time":"","year":"2019","region":"日本","summary":"高一夏天，少年森岛帆高从离岛离家出走来到东京，在连绵阴雨中遇见与弟弟相依为命、拥有“让天空放晴”能力的少女天野阳菜。两人合作以放晴的能力谋生，感情日渐加深，但这份能力背后隐藏着需要付出的代价。","review":"","download":"https://movie.douban.com/subject/30402296/"},{"title":"百米","original_title":"ひゃくえむ。","director":"岩井泽健治","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102170857461.webp","category":["动画","运动","剧情"],"stars":10,"watch_time":"","year":"2025","region":"日本","summary":"天生跑得快的少年富樫，与为了忘记痛苦而开始奔跑的转学生小宫，因百米短跑结下羁绊，既是竞争对手，又是朋友。多年后，已成为天才跑者的富樫因必须持续获胜而感到恐惧与迷茫，而小宫也以顶尖跑者之一的身份再度出现在他面前。100米的赛道成为两人赌上一切、交织激情与疯狂的舞台。","review":"","download":"https://movie.douban.com/subject/36907263/"},{"title":"灵笼 第一季","director":"董相博","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102171916198.webp","category":["动作","科幻","动画","冒险"],"stars":7,"watch_time":"","year":"2019","region":"中国大陆","summary":"不久的未来，人类迈向星河寻找新家园的行动因一场剧烈的地质浩劫而中断，地表沦为废墟，幸存者被迫栖身于悬浮的“灯塔”之上。灯塔内森严的等级与光影教会的统治维持着脆弱的秩序，而地面则被诡异的玛娜生态与凶残怪物占据。猎荒者队长马克在一次地面任务中带回神秘少女冉冰，她的出现逐渐撼动了灯塔看似稳固的一切。","review":"","download":"https://movie.douban.com/subject/27121260/"},{"title":"灵笼 第二季","director":"董相博","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102171917749.webp","category":["动作","科幻","动画"],"stars":7,"watch_time":"","year":"2025","region":"中国大陆","summary":"第二季承接第一季结尾的巨变。马克的身份与灯塔的真相被层层揭开，冉冰的命运牵动全局。地面玛娜生态的威胁持续升级，而灯塔内部在失去原有秩序后陷入新的分裂与挣扎。幸存者们不得不在更残酷的生存压力下，重新审视“人”与“怪物”的边界。","review":"","download":"https://movie.douban.com/subject/36467256/"},{"title":"画江湖之不良人4","director":"舒奕橙","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102171626509.webp","category":["动作","动画","武侠"],"stars":10,"watch_time":"","year":"2021","region":"中国大陆","summary":"剧情承接第三季。李星云等人为解开蛊毒之困，深入十万大山，踏上凶险莫测的娆疆之旅。神秘的十二峒、各方势力的围追堵截，以及娆疆内部盘根错节的恩怨，让这趟旅程步步杀机。在绝境之中，李星云与同伴们必须找到破局之法，全身而退。","review":"","download":"https://movie.douban.com/subject/34896010/"},{"title":"画江湖之不良人5","director":"李帅帅 / 付亮","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102171718070.webp","category":["动作","动画","武侠"],"stars":8,"watch_time":"","year":"2022","region":"中国大陆","summary":"娆疆一行归来，中原已物是人非。李嗣源称监国，借天子之名大肆绞杀不良人，而身为天子的李星云虽已兼修霸道与天道，却被迫在权谋博弈与个人命运之间做出抉择。成长蜕变之后，他面对的是一张比以往更加凶险的政治棋局。","review":"","download":"https://movie.douban.com/subject/35524406/"},{"title":"画江湖之不良人6","director":"李帅帅","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102171520997.webp","category":["动作","动画","武侠"],"stars":8,"watch_time":"","year":"2023","region":"中国大陆","summary":"剧情承接第五季。李星云接替袁天罡成为新一任不良帅，而监国李嗣源独揽朝政，漠北大军乘势进犯，岐国独木难支。李星云与张子凡联手布局，以天下为棋盘，在庙堂与沙场之间与李嗣源及漠北势力展开一场关乎天下归属的终极对弈。","review":"","download":"https://movie.douban.com/subject/35801116/"},{"title":"学园孤岛","original_title":"がっこうぐらし！","director":"安藤正臣","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102180928491.webp","category":["动画","恐怖","校园","生存"],"stars":10,"watch_time":"","year":"2015","region":"日本","summary":"巡之丘学园的“学园生活部”由丈枪由纪、惠飞须泽胡桃、若狭悠里、直树美纪四人组成，日常看似是悠闲的校园社团活动。然而这份“日常”建立在一个被丧尸包围的末日校园之上——由纪眼中的完好校园，很大程度上是她与同伴们为了继续“活着”而共同维持的心理滤镜。随着外部威胁与内部创伤的逼近，少女们必须在“维持日常”与“直面现实”之间做出选择。","review":"","download":"https://movie.douban.com/subject/25911592/"},{"title":"夏洛特","original_title":"Charlotte","director":"浅井义之","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102181000712.webp","category":["动画","超能力","校园","剧情"],"stars":"10","watch_time":"","year":"2015","region":"日本","summary":"乙坂有宇拥有“夺取他人身体”的超能力，多年来靠它过着平稳的优等生生活，直到转学生有利奈绪出现，揭露了他能力的真相，并将他带入星之海学园学生会——一个专门收容和保护超能力者的组织。有宇被迫开始直面自己的能力与责任，而奈绪身上“掠夺他人能力”的秘密，也将他推向一场关乎所有超能力者命运的终局。","review":"","download":"https://movie.douban.com/subject/26287800/"},{"title":"可塑性记忆","original_title":"プラスティック・メモリーズ","director":"藤原佳幸","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102181041378.webp","category":["动画","科幻","爱情","催泪"],"stars":"10","watch_time":"","year":"2015","region":"日本","summary":"未来世界，搭载“Giftia”人工智能的人形机器人已融入人类社会，但它们的使用寿命只有 9 年。高考落榜的水柿司进入 SAI 社终端服务部门，与寿命即将耗尽的少女机器人艾拉组成搭档，负责回收即将到期的 Giftia。在一次次注定告别的任务中，司与艾拉之间逐渐产生了超越人与机器界限的情感，而他们共同面对的，是一段从一开始就已知终点的陪伴。","review":"","download":"https://movie.douban.com/subject/26035165/"},{"title":"天使的心跳","original_title":"Angel Beats!","director":"岸诚二","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102181110138.webp","category":["动画","奇幻","校园","催泪"],"stars":"10","watch_time":"","year":"2010","region":"日本","summary":"死后世界的学校里，所有学生都带着生前未了的遗憾。音无结弦失去了记忆，被拉入“死后世界战线”（SSS），与同伴们一起对抗维护校园秩序的“天使”立华奏。SSS 的宗旨是反抗命运、拒绝“释怀”，但随着与天使的冲突加深，音无逐渐意识到，真正的出口或许不是对抗，而是面对并接受那些遗憾。","review":"","download":"https://movie.douban.com/subject/4202090/"},{"title":"末日时在做什么？有没有空？可以来拯救吗？","original_title":"終末なにしてますか？忙しいですか？救ってもらっていいですか？","director":"和田纯一","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102181213136.webp","category":["动画","奇幻","爱情","催泪"],"stars":"7","watch_time":"","year":"2017","region":"日本","summary":"地表被兽群占领后，残余种族移居浮游大陆。人类最后的“准勇者”威廉·克梅修，在兵器仓库中遇到了担任管理人的少女珂朵莉——她是一族中注定作为“妖精兵器”战斗至死的存在。两个被世界遗弃的人在海边小岛上度过了一段安静而温暖的日常，而这份日常的尽头，是珂朵莉必须奔赴的战场，以及一场早已写好的告别。","review":"","download":"https://movie.douban.com/subject/26829746/"},{"title":"DARLING in the FRANXX","original_title":"ダーリン・イン・ザ・フランキス","director":"锦织敦史","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102181255492.webp","category":["动画","科幻","机甲","战斗"],"stars":"8","watch_time":"","year":"2018","region":"日本","summary":"遥远的未来，人类居住在移动要塞都市“种植园”中，孩子们被培养为驾驶巨大机甲“FRANXX”对抗叫龙的驾驶员。代号 016 的少年广因无法与任何人配对而被视为落伍者，直到他遇见了代号 002 的神秘少女——她拥有尖角与强大的战斗能力，却只肯与“DARLING”并肩作战。两人的相遇撕开了种植园“贤人”体系下被精心掩埋的真相。","review":"","download":"https://movie.douban.com/subject/27080657/"},{"title":"罪恶王冠","original_title":"ギルティクラウン","director":"荒木哲郎","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102181319946.webp","category":["动画","科幻","战斗","剧情"],"stars":"6","watch_time":"","year":"2011","region":"日本","summary":"2039 年，日本在 GHQ 的武力介入下处于被支配状态。平凡的高中生樱满集在偶然中获得了“王的能力”——从他人心中抽出“虚空”作为武器。在反抗组织“葬仪社”的领袖恙神涯与神秘歌姬楪祈的引导下，集被推入一场关乎日本命运的斗争。但随着力量的使用，他逐渐发现，拔出他人的“心”这件事本身，就带着无法回避的代价。","review":"","download":"https://movie.douban.com/subject/6518736/"},{"title":"漆黑的子弹","original_title":"ブラック・ブレット","director":"小岛正幸","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102181352057.webp","category":["动画","科幻","战斗","末日"],"stars":"8","watch_time":"","year":"2014","region":"日本","summary":"2020 年，人类在与“原肠动物”的战争中惨败，残余人口被压缩在狭窄的居住区内。民间安保公司“民警”负责讨伐原肠动物，其战斗主力是被称为“受诅之子”的少女——她们体内携带原肠动物病毒，拥有强大力量，却被社会视为应当被隔离的存在。少年里见莲太郎与他的搭档蓝原延珠，便是在这样的歧视与战斗中，试图守住“普通地活着”这件事。","review":"","download":"https://movie.douban.com/subject/25741563/"},{"title":"境界的彼方","original_title":"境界の彼方","director":"石立太一","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102181408277.webp","category":["动画","奇幻","校园","战斗"],"stars":"10","watch_time":"","year":"2013","region":"日本","summary":"半妖少年神原秋人是不死之身，体内寄宿着最强妖梦“境界的彼方”。某天，他遇到了一心寻死的异界士少女栗山未来——她拥有操纵血液的特殊能力。未来为了讨伐“境界的彼方”而接近秋人，两人却在相处中逐渐建立起无法轻易割舍的羁绊。当“境界的彼方”真正开始失控，秋人与未来必须面对的问题是：拯救对方，是否意味着必须牺牲自己。","review":"","download":"https://movie.douban.com/subject/11226094/"},{"title":"你好世界","original_title":"HELLO WORLD","director":"伊藤智彦","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102181440580.webp","category":["动画","科幻","爱情","虚拟现实"],"stars":"10","watch_time":"","year":"2019","region":"日本","summary":"2027 年的京都，高中生直实遇到了自称来自 10 年后的“自己”。未来的直实告诉他，他将会与琉璃相遇并相爱，而琉璃会在烟花大会上因雷击事故失去意识。为了拯救琉璃，直实被卷入一场跨越现实与虚拟世界的行动。但随着“记录”与“现实”的边界逐渐模糊，直实必须面对一个更残酷的命题：他所要拯救的“世界”，究竟是谁的世界。","review":"","download":"https://movie.douban.com/subject/30401194/"},{"title":"樱花庄的宠物女孩","original_title":"さくら荘のペットな彼女","director":"石塚敦子 / 铃木薰 / 樱美胜志 / 渡边琴乃 / 池端隆史","cover":"https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102181506455.webp","category":["动画","剧情","校园","恋爱"],"stars":"10","watch_time":"","year":"2012","region":"日本","summary":"因收养流浪猫而被普通宿舍驱逐的神田空太，不得已搬进了人称“问题学生集中营”的老旧宿舍——樱花庄。在这里，他遇见了生活自理能力为零、却拥有世界级绘画天赋的天然少女椎名真白。以“帮助真白找到人生目标”为契机，空太与樱花庄里一群性格各异的怪才们，共同度过了一段充满梦想、挫折、嫉妒与温暖的青春时光。","review":"","download":"https://movie.douban.com/subject/10581328/"}]}]</script><noscript><p class="movie-noscript">请开启 JavaScript 后查看观影片单。</p></noscript></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/images/touxiang.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">Cicade</div><div class="author-info-description">要想取得什么样的结果，<br>就得付出什么样的代价。</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">30</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">12</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">4</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog <br>我真的很喜欢去经历和体验一个又一个故事，这太令人着迷了，希望也可以在这里写下自己的故事！</div></div><div class="card-widget card-calendar" id="aside-calendar"><div class="item-headline"><i class="fas fa-calendar-day"></i><span>日历</span></div><div class="item-content"><div class="cal-skeleton">日历加载中…</div>
+</div></div><div class="card-widget card-countdown" id="aside-countdown"><div class="item-headline"><i class="fas fa-hourglass-half"></i><span>倒计时</span></div><div class="item-content"><div class="cal-skeleton">倒计时加载中…</div>
+</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2027/01/02/%E8%BD%AC%E8%BD%BD-MAD%E5%89%AA%E8%BE%91%E6%95%99%E7%A8%8B%E6%91%98%E5%BD%95%EF%BC%9A%E9%80%89%E9%95%9C%E3%80%81%E5%8F%99%E4%BA%8B%E8%8A%82%E5%A5%8F%E4%B8%8E%E8%BD%AC%E5%9C%BA%E7%BB%86%E8%8A%82/" title="(转载)MAD剪辑教程摘录：选镜、叙事节奏与转场细节"><img src="https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20260408102730922.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="(转载)MAD剪辑教程摘录：选镜、叙事节奏与转场细节"/></a><div class="content"><a class="title" href="/2027/01/02/%E8%BD%AC%E8%BD%BD-MAD%E5%89%AA%E8%BE%91%E6%95%99%E7%A8%8B%E6%91%98%E5%BD%95%EF%BC%9A%E9%80%89%E9%95%9C%E3%80%81%E5%8F%99%E4%BA%8B%E8%8A%82%E5%A5%8F%E4%B8%8E%E8%BD%AC%E5%9C%BA%E7%BB%86%E8%8A%82/" title="(转载)MAD剪辑教程摘录：选镜、叙事节奏与转场细节">(转载)MAD剪辑教程摘录：选镜、叙事节奏与转场细节</a><time datetime="2027-01-02T20:49:37.000Z" title="发表于 2027-01-02 20:49:37">2027-01-02</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2027/01/02/%E5%91%8A%E5%88%ABMAD%E5%88%B6%E4%BD%9C%E6%80%9D%E8%B7%AF/" title="“告别”MAD制作思路"><img src="https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20260405093627698.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="“告别”MAD制作思路"/></a><div class="content"><a class="title" href="/2027/01/02/%E5%91%8A%E5%88%ABMAD%E5%88%B6%E4%BD%9C%E6%80%9D%E8%B7%AF/" title="“告别”MAD制作思路">“告别”MAD制作思路</a><time datetime="2027-01-02T16:39:04.000Z" title="发表于 2027-01-02 16:39:04">2027-01-02</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2027/01/02/%E8%BD%AC%E8%BD%BD-MAD%E7%BC%96%E6%8E%92/" title="(转载)MAD编排"><img src="https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270102210005592.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="(转载)MAD编排"/></a><div class="content"><a class="title" href="/2027/01/02/%E8%BD%AC%E8%BD%BD-MAD%E7%BC%96%E6%8E%92/" title="(转载)MAD编排">(转载)MAD编排</a><time datetime="2027-01-02T16:38:32.000Z" title="发表于 2027-01-02 16:38:32">2027-01-02</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2027/01/01/%E7%9C%9F%E5%AE%9E%E8%87%AA%E6%9C%89%E4%B8%87%E9%92%A7%E4%B9%8B%E5%8A%9B/" title="真实自有万钧之力"><img src="https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20270101215946834.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="真实自有万钧之力"/></a><div class="content"><a class="title" href="/2027/01/01/%E7%9C%9F%E5%AE%9E%E8%87%AA%E6%9C%89%E4%B8%87%E9%92%A7%E4%B9%8B%E5%8A%9B/" title="真实自有万钧之力">真实自有万钧之力</a><time datetime="2027-01-01T20:48:19.000Z" title="发表于 2027-01-01 20:48:19">2027-01-01</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/04/28/%E5%AE%9E%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%88%E4%B8%80%EF%BC%89/" title="实习记录（一）"><img src="https://cicade-tuchuang.oss-cn-shanghai.aliyuncs.com/20260428232051630.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="实习记录（一）"/></a><div class="content"><a class="title" href="/2026/04/28/%E5%AE%9E%E4%B9%A0%E8%AE%B0%E5%BD%95%EF%BC%88%E4%B8%80%EF%BC%89/" title="实习记录（一）">实习记录（一）</a><time datetime="2026-04-28T22:53:28.000Z" title="发表于 2026-04-28 22:53:28">2026-04-28</time></div></div></div></div><div class="card-widget card-categories"><div class="item-headline">
+            <i class="fas fa-folder-open"></i>
+            <span>分类</span>
+            
+          </div>
+          <ul class="card-category-list" id="aside-cat-list">
+            <li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%85%B4%E8%B6%A3%E7%88%B1%E5%A5%BD/"><span class="card-category-list-name">兴趣爱好</span><span class="card-category-list-count">10</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%A8%B1%E4%B9%90/"><span class="card-category-list-name">娱乐</span><span class="card-category-list-count">2</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%AD%A6%E4%B9%A0/"><span class="card-category-list-name">学习</span><span class="card-category-list-count">19</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E7%94%9F%E6%B4%BB/"><span class="card-category-list-name">生活</span><span class="card-category-list-count">2</span></a></li>
+          </ul></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>标签</span></div><div class="card-tag-cloud"><a href="/tags/%E7%A7%91%E7%A0%94/" style="font-size: 1.45em; color: rgb(85, 75, 66);">科研</a><a href="/tags/illustrator-PS/" style="font-size: 1.27em; color: rgb(104, 79, 179);">illustrator/PS</a><a href="/tags/python/" style="font-size: 1.39em; color: rgb(98, 50, 69);">python</a><a href="/tags/%E9%98%85%E8%AF%BB/" style="font-size: 1.21em; color: rgb(89, 79, 165);">阅读</a><a href="/tags/AI/" style="font-size: 1.15em; color: rgb(66, 50, 67);">AI</a><a href="/tags/%E6%80%BB%E7%BB%93/" style="font-size: 1.15em; color: rgb(76, 50, 141);">总结</a><a href="/tags/MAD/" style="font-size: 1.27em; color: rgb(122, 86, 131);">MAD</a><a href="/tags/%E5%AE%9E%E4%B9%A0%E8%AE%B0%E5%BD%95/" style="font-size: 1.15em; color: rgb(78, 157, 106);">实习记录</a><a href="/tags/%E6%91%84%E5%BD%B1/" style="font-size: 1.15em; color: rgb(79, 131, 96);">摄影</a><a href="/tags/%E7%94%9F%E4%BF%A1%EF%BC%88R%E8%AF%AD%E8%A8%80%EF%BC%89/" style="font-size: 1.33em; color: rgb(154, 139, 59);">生信（R语言）</a><a href="/tags/%E6%B8%B8%E6%88%8F/" style="font-size: 1.21em; color: rgb(192, 95, 193);">游戏</a><a href="/tags/%E8%A7%81%E4%B9%A0%E8%AE%B0%E5%BD%95/" style="font-size: 1.21em; color: rgb(122, 159, 137);">见习记录</a></div></div><div class="card-widget card-archives">
+    <div class="item-headline">
+      <i class="fas fa-archive"></i>
+      <span>归档</span>
+      
+    </div>
+  
+    <ul class="card-archive-list">
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2027/01/">
+            <span class="card-archive-list-date">
+              一月 2027
+            </span>
+            <span class="card-archive-list-count">4</span>
+          </a>
+        </li>
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2026/04/">
+            <span class="card-archive-list-date">
+              四月 2026
+            </span>
+            <span class="card-archive-list-count">5</span>
+          </a>
+        </li>
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2026/03/">
+            <span class="card-archive-list-date">
+              三月 2026
+            </span>
+            <span class="card-archive-list-count">3</span>
+          </a>
+        </li>
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2026/02/">
+            <span class="card-archive-list-date">
+              二月 2026
+            </span>
+            <span class="card-archive-list-count">18</span>
+          </a>
+        </li>
+      
+    </ul>
+  </div><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>网站信息</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">文章数目 :</div><div class="item-count">30</div></div><div class="webinfo-item"><div class="item-name">本站总字数 :</div><div class="item-count">38.1k</div></div><div class="webinfo-item"><div class="item-name">本站访客数 :</div><div class="item-count" id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">本站总浏览量 :</div><div class="item-count" id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">最后更新时间 :</div><div class="item-count" id="last-push-date" data-lastPushDate="2027-01-02T13:20:29.063Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2026 - 2027 By Cicade</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.1</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.5.4</a></span></div><div class="footer_custom_text"><p> <a style="margin-inline:5px"target="_blank" href="https://hexo.io/"><img src="https://img.shields.io/badge/Frame-Hexo-blue?style=flat&logo=hexo" title="博客框架为Hexo_v8.1.1"></a> <a style="margin-inline:5px"target="_blank" href="https://butterfly.js.org/"><img src="https://img.shields.io/badge/Theme-Butterfly-6513df?style=flat&logo=bitdefender" title="主题版本Butterfly_v5.5.4"></a> <a style="margin-inline:5px"target="_blank" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/Source-Github-d021d6?style=flat&logo=GitHub" title="本站项目由Github托管"></a> <a style="margin-inline:5px"target="_blank" href="https://icp.gov.moe/?keyword=20260966"><img src="https://img.shields.io/badge/%E8%90%8CICP%E5%A4%87-20260966-fe1384?style-flat&logo=data:image/png;base64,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" title="萌国ICP备案"></a> </p></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button><button id="go-down" type="button" title="直达底部"><i class="fas fa-arrow-down"></i></button></div></div><div><script src="/js/utils.js?v=5.5.4"></script><script src="/js/main.js?v=5.5.4"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.9/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"></div><script src="/js/yejiao.js"></script><script defer src="/js/bubble.js"></script><script defer src="/js/inject/archive-page.js?v=1"></script><script defer src="/js/inject/category-page.js?v=2"></script><script defer src="/js/inject/stats-page.js?v=2"></script><script defer src="/js/inject/pagination-page.js?v=2"></script><script defer src="/js/lunar.js"></script><script defer src="/js/aside-calendar.js?v=1"></script><script defer src="/js/inject/home-showcase.js?v=10"></script><script defer src="/js/inject/books-page.js?v=9"></script><script defer src="/js/inject/movies-page.js?v=4"></script><script defer src="/js/inject/games-page.js?v=1"></script><script defer src="/js/random-post.js?v=2"></script><div class="aplayer no-destroy" data-id="17885406320" data-server="netease" data-theme="#F0F9EF" data-type="playlist" data-fixed="true" data-mini="true" data-listFolded="false" data-order="list" data-preload="none" data-autoplay="false" muted></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/metingjs/dist/Meting.min.js"></script><script>(() => {
+  const destroyAplayer = () => {
+    if (window.aplayers) {
+      for (let i = 0; i < window.aplayers.length; i++) {
+        if (!window.aplayers[i].options.fixed) {
+          window.aplayers[i].destroy()
+        }
+      }
+    }
+  }
+
+  const runMetingJS = () => {
+    typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+  }
+
+  btf.addGlobalFn('pjaxSend', destroyAplayer, 'destroyAplayer')
+  btf.addGlobalFn('pjaxComplete', loadMeting, 'runMetingJS')
+})()</script><script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || item.innerHTML || ""
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    if (e.request.status === 404) {
+      false
+        ? pjax.loadUrl('/404.html')
+        : window.location.href = e.request.responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="algolia-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div id="algolia-search-input"><div class="ais-SearchBox"><form class="ais-SearchBox-form" action="" role="search" novalidate=""><input class="ais-SearchBox-input" type="search" placeholder="搜索文章" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="512" aria-label="Search"/><button class="ais-SearchBox-submit" type="submit" title="Submit the search query" style="display:none;"><svg class="ais-SearchBox-submitIcon" width="10" height="10" viewBox="0 0 40 40" aria-hidden="true"><path d="M26.804 29.01c-2.832 2.34-6.465 3.746-10.426 3.746C7.333 32.756 0 25.424 0 16.378 0 7.333 7.333 0 16.378 0c9.046 0 16.378 7.333 16.378 16.378 0 3.96-1.406 7.594-3.746 10.426l10.534 10.534c.607.607.61 1.59-.004 2.202-.61.61-1.597.61-2.202.004L26.804 29.01zm-10.426.627c7.323 0 13.26-5.936 13.26-13.26 0-7.32-5.937-13.257-13.26-13.257C9.056 3.12 3.12 9.056 3.12 16.378c0 7.323 5.936 13.26 13.258 13.26z"></path></svg></button></form></div><hr/><div id="algolia-search-results"><div id="algolia-hits"><div id="algolia-hits-empty" style="display:none;"></div><div class="ais-Hits" style="display:none;"><ol class="ais-Hits-list"></ol></div></div><div class="ais-Pagination" id="algolia-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="algolia-info"><span class="ais-Stats-text"></span><a class="algolia-poweredBy" href="https://www.algolia.com/?utm_source=algoliasearch.js&amp;utm_medium=website&amp;utm_content=localhost&amp;utm_campaign=poweredby" target="_blank" aria-label="Search by Algolia" rel="noopener noreferrer"><svg class="ais-PoweredBy-logo" height="1.2em" viewBox="0 0 572 64" style="width: auto;"><path fill="#36395A" d="M16 48.3c-3.4 0-6.3-.6-8.7-1.7A12.4 12.4 0 0 1 1.9 42C.6 40 0 38 0 35.4h6.5a6.7 6.7 0 0 0 3.9 6c1.4.7 3.3 1.1 5.6 1.1 2.2 0 4-.3 5.4-1a7 7 0 0 0 3-2.4 6 6 0 0 0 1-3.4c0-1.5-.6-2.8-1.9-3.7-1.3-1-3.3-1.6-5.9-1.8l-4-.4c-3.7-.3-6.6-1.4-8.8-3.4a10 10 0 0 1-3.3-7.9c0-2.4.6-4.6 1.8-6.4a12 12 0 0 1 5-4.3c2.2-1 4.7-1.6 7.5-1.6s5.5.5 7.6 1.6a12 12 0 0 1 5 4.4c1.2 1.8 1.8 4 1.8 6.7h-6.5a6.4 6.4 0 0 0-3.5-5.9c-1-.6-2.6-1-4.4-1s-3.2.3-4.4 1c-1.1.6-2 1.4-2.6 2.4-.5 1-.8 2-.8 3.1a5 5 0 0 0 1.5 3.6c1 1 2.6 1.7 4.7 1.9l4 .3c2.8.2 5.2.8 7.2 1.8 2.1 1 3.7 2.2 4.9 3.8a9.7 9.7 0 0 1 1.7 5.8c0 2.5-.7 4.7-2 6.6a13 13 0 0 1-5.6 4.4c-2.4 1-5.2 1.6-8.4 1.6Zm35.6 0c-2.6 0-4.8-.4-6.7-1.3a13 13 0 0 1-4.7-3.5 17.1 17.1 0 0 1-3.6-10.4v-1c0-2 .3-3.8 1-5.6a13 13 0 0 1 7.3-8.3 15 15 0 0 1 6.3-1.4A13.2 13.2 0 0 1 64 24.3c1 2.2 1.6 4.6 1.6 7.2V34H39.4v-4.3h21.8l-1.8 2.2c0-2-.3-3.7-.9-5.1a7.3 7.3 0 0 0-2.7-3.4c-1.2-.7-2.7-1.1-4.6-1.1s-3.4.4-4.7 1.3a8 8 0 0 0-2.9 3.6c-.6 1.5-.9 3.3-.9 5.4 0 2 .3 3.7 1 5.3a7.9 7.9 0 0 0 2.8 3.7c1.3.8 3 1.3 5 1.3s3.8-.5 5.1-1.3c1.3-1 2.1-2 2.4-3.2h6a11.8 11.8 0 0 1-7 8.7 16 16 0 0 1-6.4 1.2ZM80 48c-2.2 0-4-.3-5.7-1a8.4 8.4 0 0 1-3.7-3.3 9.7 9.7 0 0 1-1.3-5.2c0-2 .5-3.8 1.5-5.2a9 9 0 0 1 4.3-3.1c1.8-.7 4-1 6.7-1H89v4.1h-7.5c-2 0-3.4.5-4.4 1.4-1 1-1.6 2.1-1.6 3.6s.5 2.7 1.6 3.6c1 1 2.5 1.4 4.4 1.4 1.1 0 2.2-.2 3.2-.7 1-.4 1.9-1 2.6-2 .6-1 1-2.4 1-4.2l1.7 2.1c-.2 2-.7 3.8-1.5 5.2a9 9 0 0 1-3.4 3.3 12 12 0 0 1-5.3 1Zm9.5-.7v-8.8h-1v-10c0-1.8-.5-3.2-1.4-4.1-1-1-2.4-1.4-4.2-1.4a142.9 142.9 0 0 0-10.2.4v-5.6a74.8 74.8 0 0 1 8.6-.4c3 0 5.5.4 7.5 1.2s3.4 2 4.4 3.6c1 1.7 1.4 4 1.4 6.7v18.4h-5Zm12.9 0V17.8h5v12.3h-.2c0-4.2 1-7.4 2.8-9.5a11 11 0 0 1 8.3-3.1h1v5.6h-2a9 9 0 0 0-6.3 2.2c-1.5 1.5-2.2 3.6-2.2 6.4v15.6h-6.4Zm34.4 1a15 15 0 0 1-6.6-1.3c-1.9-.9-3.4-2-4.7-3.5a15.5 15.5 0 0 1-2.7-5c-.6-1.7-1-3.6-1-5.4v-1c0-2 .4-3.8 1-5.6a15 15 0 0 1 2.8-4.9c1.3-1.5 2.8-2.6 4.6-3.5a16.4 16.4 0 0 1 13.3.2c2 1 3.5 2.3 4.8 4a12 12 0 0 1 2 6H144c-.2-1.6-1-3-2.2-4.1a7.5 7.5 0 0 0-5.2-1.7 8 8 0 0 0-4.7 1.3 8 8 0 0 0-2.8 3.6 13.8 13.8 0 0 0 0 10.3c.6 1.5 1.5 2.7 2.8 3.6s2.8 1.3 4.8 1.3c1.5 0 2.7-.2 3.8-.8a7 7 0 0 0 2.6-2c.7-1 1-2 1.2-3.2h6.2a11 11 0 0 1-2 6.2 15.1 15.1 0 0 1-11.8 5.5Zm19.7-1v-40h6.4V31h-1.3c0-3 .4-5.5 1.1-7.6a9.7 9.7 0 0 1 3.5-4.8A9.9 9.9 0 0 1 172 17h.3c3.5 0 6 1.1 7.9 3.5 1.7 2.3 2.6 5.7 2.6 10v16.8h-6.4V29.6c0-2.1-.6-3.8-1.8-5a6.4 6.4 0 0 0-4.8-1.8c-2 0-3.7.7-5 2a7.8 7.8 0 0 0-1.9 5.5v17h-6.4Zm63.8 1a12.2 12.2 0 0 1-10.9-6.2 19 19 0 0 1-1.8-7.3h1.4v12.5h-5.1v-40h6.4v19.8l-2 3.5c.2-3.1.8-5.7 1.9-7.7a11 11 0 0 1 4.4-4.5c1.8-1 3.9-1.5 6.1-1.5a13.4 13.4 0 0 1 12.8 9.1c.7 1.9 1 3.8 1 6v1c0 2.2-.3 4.1-1 6a13.6 13.6 0 0 1-13.2 9.4Zm-1.2-5.5a8.4 8.4 0 0 0 7.9-5c.7-1.5 1.1-3.3 1.1-5.3s-.4-3.8-1.1-5.3a8.7 8.7 0 0 0-3.2-3.6 9.6 9.6 0 0 0-9.2-.2 8.5 8.5 0 0 0-3.3 3.2c-.8 1.4-1.3 3-1.3 5v2.3a9 9 0 0 0 1.3 4.8 9 9 0 0 0 3.4 3c1.4.7 2.8 1 4.4 1Zm27.3 3.9-10-28.9h6.5l9.5 28.9h-6Zm-7.5 12.2v-5.7h4.9c1 0 2-.1 2.9-.4a4 4 0 0 0 2-1.4c.4-.7.9-1.6 1.2-2.7l8.6-30.9h6.2l-9.3 32.4a14 14 0 0 1-2.5 5 8.9 8.9 0 0 1-4 2.8c-1.5.6-3.4.9-5.6.9h-4.4Zm9-12.2v-5.2h6.4v5.2H248Z"></path><path fill="#003DFF" d="M534.4 9.1H528a.8.8 0 0 1-.7-.7V1.8c0-.4.2-.7.6-.8l6.5-1c.4 0 .8.2.9.6v7.8c0 .4-.4.7-.8.7zM428 35.2V.8c0-.5-.3-.8-.7-.8h-.2l-6.4 1c-.4 0-.7.4-.7.8v35c0 1.6 0 11.8 12.3 12.2.5 0 .8-.4.8-.8V43c0-.4-.3-.7-.6-.8-4.5-.5-4.5-6-4.5-7zm106.5-21.8H528c-.4 0-.7.4-.7.8v34c0 .4.3.8.7.8h6.5c.4 0 .8-.4.8-.8v-34c0-.5-.4-.8-.8-.8zm-17.7 21.8V.8c0-.5-.3-.8-.8-.8l-6.5 1c-.4 0-.7.4-.7.8v35c0 1.6 0 11.8 12.3 12.2.4 0 .8-.4.8-.8V43c0-.4-.3-.7-.7-.8-4.4-.5-4.4-6-4.4-7zm-22.2-20.6a16.5 16.5 0 0 1 8.6 9.3c.8 2.2 1.3 4.8 1.3 7.5a19.4 19.4 0 0 1-4.6 12.6 14.8 14.8 0 0 1-5.2 3.6c-2 .9-5.2 1.4-6.8 1.4a21 21 0 0 1-6.7-1.4 15.4 15.4 0 0 1-8.6-9.3 21.3 21.3 0 0 1 0-14.4 15.2 15.2 0 0 1 8.6-9.3c2-.8 4.3-1.2 6.7-1.2s4.6.4 6.7 1.2zm-6.7 27.6c2.7 0 4.7-1 6.2-3s2.2-4.3 2.2-7.8-.7-6.3-2.2-8.3-3.5-3-6.2-3-4.7 1-6.1 3c-1.5 2-2.2 4.8-2.2 8.3s.7 5.8 2.2 7.8 3.5 3 6.2 3zm-88.8-28.8c-6.2 0-11.7 3.3-14.8 8.2a18.6 18.6 0 0 0 4.8 25.2c1.8 1.2 4 1.8 6.2 1.7s.1 0 .1 0h.9c4.2-.7 8-4 9.1-8.1v7.4c0 .4.3.7.8.7h6.4a.7.7 0 0 0 .7-.7V14.2c0-.5-.3-.8-.7-.8h-13.5zm6.3 26.5a9.8 9.8 0 0 1-5.7 2h-.5a10 10 0 0 1-9.2-14c1.4-3.7 5-6.3 9-6.3h6.4v18.3zm152.3-26.5h13.5c.5 0 .8.3.8.7v33.7c0 .4-.3.7-.8.7h-6.4a.7.7 0 0 1-.8-.7v-7.4c-1.2 4-4.8 7.4-9 8h-.1a4.2 4.2 0 0 1-.5.1h-.9a10.3 10.3 0 0 1-7-2.6c-4-3.3-6.5-8.4-6.5-14.2 0-3.7 1-7.2 3-10 3-5 8.5-8.3 14.7-8.3zm.6 28.4c2.2-.1 4.2-.6 5.7-2V21.7h-6.3a9.8 9.8 0 0 0-9 6.4 10.2 10.2 0 0 0 9.1 13.9h.5zM452.8 13.4c-6.2 0-11.7 3.3-14.8 8.2a18.5 18.5 0 0 0 3.6 24.3 10.4 10.4 0 0 0 13 .6c2.2-1.5 3.8-3.7 4.5-6.1v7.8c0 2.8-.8 5-2.2 6.3-1.5 1.5-4 2.2-7.5 2.2l-6-.3c-.3 0-.7.2-.8.5l-1.6 5.5c-.1.4.1.8.5 1h.1c2.8.4 5.5.6 7 .6 6.3 0 11-1.4 14-4.1 2.7-2.5 4.2-6.3 4.5-11.4V14.2c0-.5-.4-.8-.8-.8h-13.5zm6.3 8.2v18.3a9.6 9.6 0 0 1-5.6 2h-1a10.3 10.3 0 0 1-8.8-14c1.4-3.7 5-6.3 9-6.3h6.4zM291 31.5A32 32 0 0 1 322.8 0h30.8c.6 0 1.2.5 1.2 1.2v61.5c0 1.1-1.3 1.7-2.2 1l-19.2-17a18 18 0 0 1-11 3.4 18.1 18.1 0 1 1 18.2-14.8c-.1.4-.5.7-.9.6-.1 0-.3 0-.4-.2l-3.8-3.4c-.4-.3-.6-.8-.7-1.4a12 12 0 1 0-2.4 8.3c.4-.4 1-.5 1.6-.2l14.7 13.1v-46H323a26 26 0 1 0 10 49.7c.8-.4 1.6-.2 2.3.3l3 2.7c.3.2.3.7 0 1l-.2.2a32 32 0 0 1-47.2-28.6z"></path></svg></a></div></div></div></div><div id="search-mask"></div><script src="https://cdn.jsdelivr.net/npm/algoliasearch@5.47.0/dist/lite/builds/browser.umd.min.js"></script><script src="/js/search/algolia.js?v=5.5.4"></script></div></div><!-- hexo injector body_end start --><div class="js-pjax"><script async="async">var arr = document.getElementsByClassName('recent-post-item');
+for(var i = 0;i<arr.length;i++){
+    arr[i].classList.add('wow');
+    arr[i].classList.add('animate__zoomIn');
+    arr[i].setAttribute('data-wow-duration', '1s');
+    arr[i].setAttribute('data-wow-delay', '0s');
+    arr[i].setAttribute('data-wow-offset', '100');
+    arr[i].setAttribute('data-wow-iteration', '1');
+  }</script><script async="async">var arr = document.getElementsByClassName('card-widget');
+for(var i = 0;i<arr.length;i++){
+    arr[i].classList.add('wow');
+    arr[i].classList.add('animate__zoomIn');
+    arr[i].setAttribute('data-wow-duration', '');
+    arr[i].setAttribute('data-wow-delay', '');
+    arr[i].setAttribute('data-wow-offset', '');
+    arr[i].setAttribute('data-wow-iteration', '');
+  }</script></div><script defer src="https://npm.elemecdn.com/hexo-butterfly-wowjs/lib/wow.min.js"></script><script defer src="https://npm.elemecdn.com/hexo-butterfly-wowjs/lib/wow_init.js"></script><!-- hexo injector body_end end --></body></html>
